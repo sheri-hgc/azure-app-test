@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# tsc output
+dist/
+
+# table definitions
+snow-data/tables/*
+
+.env
+
+# logfile
+snow-data/*
+snow-data/logs.txt
+snow-data/pdf-data/pdf-data.json
+snow-data/TableNames.json
+snow-data/pdf-data/pdf-data.json
+
+#google creds
+src/modules/google/credentials
+*.env
+
+#docs
+/docs
+*.pdf
+snow-data/types.txt
+snow-data/schema.yml
+/snow-data
+/.credentials
+snow-data/pdf-data/pdf-data.json
+snow-data/TableNames.json
+/coverage
+
+#cloud-sql-proxy windows/linux bins
+cloud-sql-proxy
+cloud-sql-proxy.exe
