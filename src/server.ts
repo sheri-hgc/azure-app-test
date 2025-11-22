@@ -17,7 +17,7 @@ export class Server {
     }
 
     public static async start() {
-        const hostName = "localhost"
+        const hostName = "0.0.0.0"
         const port = 3001;
         try {
             await this.server.listen({
